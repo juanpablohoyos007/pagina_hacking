@@ -1,0 +1,71 @@
+:root {
+    --bg-color: #0d1117;
+    --text-color: #c9d1d9;
+    --accent-color: #238636; /* Verde tipo terminal */
+    --code-bg: #161b22;
+    --header-footer: #161b22;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    background-color: var(--header-footer);
+    padding: 2rem;
+    text-align: center;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+header h1 { color: var(--accent-color); margin: 0; }
+
+nav {
+    background: #21262d;
+    padding: 0.5rem;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 0 15px;
+}
+
+nav a:hover { color: var(--accent-color); }
+
+main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+
+section { margin-bottom: 3rem; border-left: 3px solid #30363d; padding-left: 1.5rem; }
+
+h2, h3 { color: var(--accent-color); }
+
+pre {
+    background-color: var(--code-bg);
+    padding: 1rem;
+    border-radius: 5px;
+    border: 1px solid #30363d;
+    overflow-x: auto;
+}
+
+code { font-family: 'Courier New', Courier, monospace; color: #79c0ff; }
+
+.note { background: #1f1b05; border-left: 5px solid #e3b341; padding: 10px; margin: 10px 0; }
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: var(--header-footer);
+    font-size: 0.8rem;
+}
